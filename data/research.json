@@ -1,0 +1,29 @@
+{
+    "project": {
+        "title": "Liberia Computer Science and Science of Technology Research",
+        "description": "Research into computer science, technology, telecommunications and digital innovation in Liberia."
+    },
+
+    "areas": [
+        {
+            "name": "Computer Science",
+            "description": "Research into computing, programming, software and digital systems."
+        },
+        {
+            "name": "Information Technology",
+            "description": "Research into IT infrastructure, services and technology adoption."
+        },
+        {
+            "name": "Telecommunications",
+            "description": "Research into mobile networks, broadband and Internet infrastructure."
+        },
+        {
+            "name": "Artificial Intelligence",
+            "description": "Research into AI applications, opportunities and challenges."
+        },
+        {
+            "name": "Cybersecurity",
+            "description": "Research into cybersecurity, privacy and digital protection."
+        }
+    ]
+}

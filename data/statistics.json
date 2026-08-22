@@ -1,0 +1,37 @@
+{
+    "statistics": [
+
+        {
+            "name": "Internet Penetration",
+            "value": null,
+            "unit": "%",
+            "year": null,
+            "source": ""
+        },
+
+        {
+            "name": "Mobile Connectivity",
+            "value": null,
+            "unit": "%",
+            "year": null,
+            "source": ""
+        },
+
+        {
+            "name": "4G Coverage",
+            "value": null,
+            "unit": "%",
+            "year": null,
+            "source": ""
+        },
+
+        {
+            "name": "5G Availability",
+            "value": null,
+            "unit": "%",
+            "year": null,
+            "source": ""
+        }
+
+    ]
+}

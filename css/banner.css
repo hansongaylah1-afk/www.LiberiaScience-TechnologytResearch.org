@@ -1,0 +1,89 @@
+/* =========================================
+   Liberia Country Banner
+   ========================================= */
+
+.country-banner {
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 1000;
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 10px 20px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    background: #f5f5f5;
+
+    border-bottom: 2px solid #222;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================================
+   Mini Liberian Flag
+   ========================================= */
+
+.mini-flag {
+
+    width: 45px;
+
+    height: 30px;
+
+    position: relative;
+
+    background: repeating-linear-gradient(
+        to bottom,
+        #bf0a30 0,
+        #bf0a30 2.3px,
+        white 2.3px,
+        white 4.6px
+    );
+
+}
+
+
+/* Blue Canton */
+
+.mini-canton {
+
+    position: absolute;
+
+    top: 0;
+
+    left: 0;
+
+    width: 19px;
+
+    height: 16px;
+
+    background: #002868;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+}
+
+
+/* White Star */
+
+.mini-canton span {
+
+    color: white;
+
+    font-size: 10px;
+
+}

@@ -1,0 +1,26 @@
+{
+    "topic": "Cybersecurity in Liberia",
+
+    "research_questions": [
+        "What are the major cybersecurity challenges facing Liberia?",
+        "How prepared are Liberian institutions to respond to cyber incidents?",
+        "What cybersecurity skills are needed in Liberia?",
+        "How can cybersecurity education be strengthened?",
+        "What policies could improve national cybersecurity?"
+    ],
+
+    "comparison_countries": [
+        "Ghana",
+        "Estonia",
+        "Singapore"
+    ],
+
+    "research_categories": [
+        "Cybersecurity policy",
+        "Cybersecurity education",
+        "Incident response",
+        "Critical infrastructure security",
+        "Public awareness",
+        "International cooperation"
+    ]
+}
